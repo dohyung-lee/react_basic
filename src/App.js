@@ -13,7 +13,7 @@ import MyArticle from './component/Myaritcle';
     super(props);
     this.state = {
       subject : {
-        title : "프론트엔드 개발자",
+        title : "프론트엔드 개발자 업무",
         desc : "기본언어인 html, css, javascipt 부터 학습합니다",
       },
       menus : [
